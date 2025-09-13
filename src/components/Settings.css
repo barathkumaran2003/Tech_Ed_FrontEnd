@@ -1,0 +1,27 @@
+.tabs-list {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.tabs-trigger {
+  padding: 10px 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: #f0f0f0;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.tabs-trigger.active {
+  background-color: #007bff;
+  color: white;
+  border-color: #007bff;
+}
+
+.tabs-content {
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 8px;
+  background: #fafafa;
+}

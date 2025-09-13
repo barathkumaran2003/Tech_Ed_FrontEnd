@@ -1,0 +1,67 @@
+.fees-report-container1 {
+  max-width: 900px;
+  margin: 30px auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  padding: 0 15px;
+}
+
+.fees-report-container1 h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #2c3e50;
+}
+
+.filter-section {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.filter-label {
+  font-weight: 600;
+  font-size: 1rem;
+  color: #2c3e50;
+}
+
+.filter-select {
+  padding: 6px 12px;
+  font-size: 1rem;
+  border-radius: 4px;
+  border: 1.5px solid #ccc;
+  transition: border-color 0.3s ease;
+}
+
+.filter-select:focus {
+  border-color: #2980b9;
+  outline: none;
+}
+
+.fees-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.fees-table th,
+.fees-table td {
+  border: 1px solid #ddd;
+  padding: 12px 15px;
+  text-align: left;
+}
+
+.fees-table th {
+  background-color: #2980b9;
+  color: white;
+  font-weight: 700;
+}
+
+.fees-table tr.overdue {
+  background-color: #ffe6e6; /* light red background for overdue rows */
+  color: #c0392b;
+  font-weight: 700;
+}
+
+.fees-table tr:nth-child(even):not(.overdue) {
+  background-color: #f9f9f9;
+}

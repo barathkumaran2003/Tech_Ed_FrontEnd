@@ -1,0 +1,324 @@
+/* General Styles for Profile Container */
+.profile-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Profile Card */
+.profile-card {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Photo Section */
+.photo-section {
+  display: flex;
+  flex-direction: column; /* Stack the image and button vertically */
+  align-items: center; /* Center align the image and button */
+  gap: 10px; /* Add spacing between the image and the button */
+}
+
+/* Profile Picture */
+.profile-pic {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+/* Upload Button */
+.upload-btn {
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s ease;
+}
+
+.upload-btn:hover {
+  background-color: #0056b3;
+}
+
+/* Info Section */
+.info-section h2 {
+  margin: 0;
+  font-size: 24px;
+  color: #333;
+}
+
+.info-section p {
+  margin: 5px 0;
+  color: #666;
+}
+
+.badges {
+  margin-top: 10px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  margin-right: 5px;
+  margin-bottom: 5px;
+}
+
+.badge.blue {
+  background-color: #007bff;
+  color: #fff;
+}
+
+.badge.green {
+  background-color: #28a745;
+  color: #fff;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.tabs button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  background-color: #e0e0e0;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s ease;
+}
+
+.tabs button.active {
+  background-color: #007bff;
+  color: #fff;
+}
+
+.tabs button:hover {
+  background-color: #0056b3;
+  color: #fff;
+}
+
+/* Academic Progress Tab */
+.academic-tab {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.academic-tab .progress {
+  margin-bottom: 20px;
+}
+
+.academic-tab label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #333;
+}
+
+.academic-tab progress {
+  width: 100%;
+  height: 20px;
+  margin-bottom: 15px;
+  appearance: none;
+}
+
+.academic-tab progress::-webkit-progress-bar {
+  background-color: #e0e0e0;
+  border-radius: 10px;
+}
+
+.academic-tab progress::-webkit-progress-value {
+  background-color: #007bff;
+  border-radius: 10px;
+}
+
+.academic-tab .chart {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 14px;
+  color: #666;
+}
+
+.academic-tab .test-results {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.academic-tab .test-results th,
+.academic-tab .test-results td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.academic-tab .test-results th {
+  background-color: #007bff;
+  color: #fff;
+  text-transform: uppercase;
+}
+
+/* Personal & Contact Info Tab */
+.personal-tab {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.personal-tab label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #333;
+}
+
+.personal-tab input,
+.personal-tab textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.personal-tab input:disabled,
+.personal-tab textarea:disabled {
+  background-color: #f0f0f0;
+  color: #999;
+}
+
+.reset-btn {
+  background-color: #dc3545;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.reset-btn:hover {
+  background-color: #c82333;
+}
+
+/* Edit Button (Floating Action Button) */
+.edit-fab {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  padding: 15px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 16px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.3s ease;
+}
+
+.edit-fab:hover {
+  background-color: #0056b3;
+}
+
+/* Support Widget */
+.support-widget {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.support-widget button {
+  background-color: #28a745;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  margin: 5px;
+}
+
+.support-widget button:hover {
+  background-color: #218838;
+}
+
+/* Fees Status Table */
+.fees-status {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.fees-status th,
+.fees-status td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.fees-status th {
+  background-color: #007bff;
+  color: #fff;
+  text-transform: uppercase;
+}
+
+.fees-status .status-badge {
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  color: #fff;
+}
+
+.fees-status .status-badge.paid {
+  background-color: #28a745;
+}
+
+.fees-status .status-badge.pending {
+  background-color: #ffc107;
+  color: #000;
+}
+
+/* Status Column */
+.status-column {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* Space between the status badge and the Pay Now button */
+}
+
+/* Pay Now Button */
+.pay-now-btn {
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: background-color 0.3s ease;
+}
+
+.pay-now-btn:hover {
+  background-color: #0056b3;
+}

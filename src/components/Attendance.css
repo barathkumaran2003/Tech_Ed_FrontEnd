@@ -1,0 +1,147 @@
+/* Main container shifts right due to sidebar */
+.attendance-content {
+  margin-left: 284px;
+  padding: 2rem;
+  background-color: #f9fafb;
+  min-height: 100vh;
+  box-sizing: border-box;
+  font-family: "Segoe UI", "Helvetica", sans-serif;
+}
+
+/* Page header */
+.attendance-header {
+  font-size: 1.75rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  color: #1e293b;
+}
+
+/* Tabs + Filters Row */
+.attendance-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+/* Tab button group */
+.tab-buttons {
+  display: flex;
+  gap: 0.75rem;
+}
+
+/* Filters: search, date, export */
+.filter-group {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+/* Button styling for plain HTML or enhancing library buttons */
+.tab-buttons button,
+.filter-group button {
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  font-size: 0.9rem;
+  cursor: pointer;
+  background-color: #3b82f6;
+  color: white;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.tab-buttons button:hover,
+.filter-group button:hover {
+  background-color: #2563eb;
+}
+
+.tab-buttons .active {
+  background-color: #3b82f6;
+  color: white;
+}
+
+/* Search input */
+.filter-group input[type="text"] {
+  padding: 8px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  min-width: 200px;
+  outline: none;
+  transition: border-color 0.3s ease-in-out;
+}
+
+.filter-group input[type="text"]:focus {
+  border-color: #3b82f6;
+}
+
+/* Card style for content block */
+.attendance-card {
+  background: white;
+  border-radius: 10px;
+  padding: 1.25rem;
+  box-shadow: 0 0 0 1px #e2e8f0, 0 4px 6px rgba(0, 0, 0, 0.03);
+  margin-top: 1rem;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Table style */
+.attendance-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  color: #1e293b;
+}
+
+.attendance-table th,
+.attendance-table td {
+  text-align: left;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.attendance-table th {
+  background-color: #f1f5f9;
+  font-weight: 600;
+  color: #475569;
+}
+
+.attendance-table tr:hover {
+  background-color: #f8fafc;
+  transition: background-color 0.2s;
+}
+
+/* Text Colors for Attendance Status */
+.text-green-600 {
+  color: #16a34a;
+}
+
+.text-red-500 {
+  color: #ef4444;
+}
+
+.text-yellow-500 {
+  color: #eab308;
+}
+
+.text-blue-500 {
+  color: #3b82f6;
+}
+
+.text-gray-500 {
+  color: #6b7280;
+}
+
+/* Fade in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
